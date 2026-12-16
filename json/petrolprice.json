@@ -16,16 +16,16 @@
       "PetroChina": "36.52",
       "Caltex": "36.52",
       "Esso": "36.52",
-      "Shell": "36.52"
+      "Shell": "34.72"
     }
   },
   {
     "type": "Diesel",
     "price": {
-      "Sinopec": "37.03",
-      "PetroChina": "37.03",
+      "Sinopec": "36.68",
+      "PetroChina": "36.68",
       "Caltex": "37.03",
-      "Esso": "37.03",
+      "Esso": "36.68",
       "Shell": "37.03"
     }
   }
