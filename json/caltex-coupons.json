@@ -7,6 +7,22 @@
             "discount": 50,
             "validCardType" : "starCard",
             "validFor": ["standard", "premium"]
+        },
+        {
+            "id": "hsbc-permium",
+            "description": "滙豐信用卡 - *白金*入滿$800減$340",
+            "spend": 800,
+            "discount": 340,
+            "validCardType" : "hsbc",
+            "validFor": ["premium"]
+        },
+        {
+            "id": "hsbc-standard",
+            "description": "滙豐信用卡 - *黃金*入滿$400減$150",
+            "spend": 400,
+            "discount": 150,
+            "validCardType" : "hsbc",
+            "validFor": ["standard"]
         }
     ]
 }
